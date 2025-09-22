@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+}
+.nav-bar {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    position: relative;
+}
+body{
+    background: linear-gradient(to right, #64b5d8, #609490, #9edff4);   
+}
+.box{
+    display: flex;
+    width: 100%;
+    justify-content:space-evenly;
+    list-style-type: none;
+    padding: 15px;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+}
+.box a{
+    text-decoration: none;
+    color: white;
+}
+.box a:visited{
+    color: white;
+}
+.box a:hover{
+    color: chocolate;
+    transition: color 0.3s ease;
+}
+.logo {
+    height: 60px;   
+    width: auto;
+    z-index: 1;
+    border-radius: 50px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+.name{
+    position: relative;
+    background-color: rgba(255, 99, 71, 0.4);
+    border-radius: 10px;
+    margin-top: 300px;
+    padding: 150px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+
+}
+.cvbutton{
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: rgb(152, 247, 152);
+    transition: color 1s ease-out;
+    margin-top: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.cvbutton:hover{
+    background-color: green;
+    color: white;
+}
+.isimage {
+    display: block;
+    flex: 1;
+    max-width:17%;
+    position: absolute;
+    left: 75%;
+    bottom:20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 100px rgba(189, 12, 12, 0.2);
+
+}
+.isimag1 {
+    max-width: 17%;   
+    display: inline-block;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.about{
+    display: block;
+    background: linear-gradient(to right, #d2a86a, #8e8448, #e9e8a4);
+    border-radius: 20px;
+    margin-top: 5px;
+}
+.aboutstroy{
+    text-align: center;
+    padding: 30px;
+    
+}
+.about div h3{
+    font-size: 30px;
+    border-radius: 30px;
+}
+.aboutstroy h1{
+    color:black;
+}
+.aboutstroy h1:hover{
+    color: darkgoldenrod;
+    font-size: 50px;
+    transition:  all 0.3s ease-in;
+}
